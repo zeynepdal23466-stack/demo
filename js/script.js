@@ -114,13 +114,13 @@ const products = [
   },
   {
     id: "dr-zeda",
-    name: "DR.ZEDA",
+    name: "DR.ZEZZDA",
     category: "icecek",
     label: "İMZA İÇECEK",
     description: "Kavun, nane, limon, kuzu kulağı ve şeftali.",
     price: 200,
     image: "images/dr-zeda.png",
-    alt: "Buzlu, altın sarısı DR.ZEDA içeceği",
+    alt: "Buzlu, altın sarısı DR.ZEZZDA içeceği",
     tags: []
   },
   {
@@ -186,7 +186,7 @@ const products = [
     description: "Yoğun çikolatalı, yumuşak dokulu brownie.",
     price: 400,
     image: "images/brownie.png",
-    alt: "Çikolatalı ZEDA brownie dilimi",
+    alt: "Çikolatalı brownie dilimi",
     featured: true,
     tags: ["chocolate", "rich", "moist", "individual", "share"]
   },
@@ -231,7 +231,7 @@ const products = [
     description: "Kremalı ekler, Antep fıstığı dokunuşuyla.",
     price: 350,
     image: "images/antep-fistikli-ekler.png",
-    alt: "Üzeri Antep fıstığı parçalarıyla kaplı ZEDA ekleri",
+    alt: "Üzeri Antep fıstığı parçalarıyla kaplı ekler",
     tags: ["classic", "creamy", "individual"]
   },
   {
@@ -253,7 +253,7 @@ const products = [
     description: "Kompakt boyutuyla gün boyu yanında.",
     price: 1600,
     image: "images/mini-termos.png",
-    alt: "ZEDA logolu beyaz mini termos",
+    alt: "Logo baskılı beyaz mini termos",
     featured: false,
     tags: []
   },
@@ -265,7 +265,7 @@ const products = [
     description: "Gün boyu sıcak ya da soğuk içecekler için.",
     price: 2000,
     image: "images/termos.png",
-    alt: "Bordo renkli, ZEDA logolu termos ve yeşil kapağı",
+    alt: "Bordo renkli termos ve yeşil kapağı",
     featured: false,
     tags: []
   }
@@ -303,7 +303,7 @@ function createProductCard(product) {
   const price = document.createElement("span");
   price.textContent = money.format(product.price);
   const note = document.createElement("span");
-  note.textContent = product.category === "aksesuar" ? "ZEDA'dan" : "Bir tane?";
+  note.textContent = product.category === "aksesuar" ? "ZEZZDA'dan" : "Bir tane?";
   bottom.append(price, note);
   info.append(title, description, bottom);
   article.append(imageWrap, info);
