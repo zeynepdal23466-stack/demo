@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f0e7"><meta name="description" content="Dört kısa soruyla kahvenin yanına en yakışan ZEDA tatlısını bul.">
+  <title>Tatlı eşleşmesi — ZEDA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=18"><script src="script.js?v=37" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="wordmark" href="index.html" aria-label="ZEDA ana sayfa">zeda<span>.</span></a><button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button><nav class="site-nav" aria-label="Ana menü"><a href="index.html">Ana sayfa</a><a href="menu.html">Menü</a><a href="kesfet.html" aria-current="page">Tatlı eşleşmesi</a><a href="magazalar.html">Mağazalar</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></nav><a class="header-note" href="menu.html">Menüye dön <span>↗</span></a></header>
+  <main>
+    <section class="quiz-intro"><p class="eyebrow">4 SORU · 1 TATLI MOLASI</p><h1>Kahvenin yanına<br><em>ne iyi gider?</em></h1><p>Tatlı krizinin şeklini anlat, sana eşlik edecek lezzeti bulalım. Bu küçük testte yanlış cevap yok.</p><span class="quiz-doodle" aria-hidden="true">✳</span></section>
+    <section class="quiz-wrap" data-quiz>
+      <div class="quiz-progress"><span data-progress-label>1 / 4</span><div class="progress-track"><span data-progress-bar></span></div><button class="quiz-reset" type="button" data-quiz-reset hidden>Baştan başla ↺</button></div>
+      <form class="quiz-form">
+        <fieldset class="quiz-step is-active" data-step="0"><legend><span>01</span> Şu an nasıl bir tatlı modu?</legend><div class="answer-grid"><label class="answer-card"><input type="radio" name="mood" value="cikolata"><span>Çikolatalı, yoğun ve biraz iddialı</span><b>●</b></label><label class="answer-card"><input type="radio" name="mood" value="hafif"><span>Hafif, ferah; içimi baymasın</span><b>●</b></label><label class="answer-card"><input type="radio" name="mood" value="meyve"><span>Meyveli, ekşi-tatlı bir şey</span><b>●</b></label><label class="answer-card"><input type="radio" name="mood" value="klasik"><span>Tanıdık bir klasik olsun</span><b>●</b></label></div></fieldset>
+        <fieldset class="quiz-step" data-step="1"><legend><span>02</span> Kahveni nasıl içiyorsun?</legend><div class="answer-grid"><label class="answer-card"><input type="radio" name="coffee" value="sert"><span>Sade ve sert</span><b>●</b></label><label class="answer-card"><input type="radio" name="coffee" value="sutlu"><span>Sütlü, yumuşak</span><b>●</b></label><label class="answer-card"><input type="radio" name="coffee" value="buzlu"><span>Buz gibi, ferah</span><b>●</b></label><label class="answer-card"><input type="radio" name="coffee" value="fark-etmez"><span>Bugün fark etmez</span><b>●</b></label></div></fieldset>
+        <fieldset class="quiz-step" data-step="2"><legend><span>03</span> Doku olarak hangisi sana daha yakın?</legend><div class="answer-grid"><label class="answer-card"><input type="radio" name="texture" value="kremali"><span>Kremalı ve yumuşacık</span><b>●</b></label><label class="answer-card"><input type="radio" name="texture" value="gevrek"><span>Çıtır çıtır</span><b>●</b></label><label class="answer-card"><input type="radio" name="texture" value="nemli"><span>Nemli, kek gibi</span><b>●</b></label><label class="answer-card"><input type="radio" name="texture" value="hafif"><span>Hafif ve puf puf</span><b>●</b></label></div></fieldset>
+        <fieldset class="quiz-step" data-step="3"><legend><span>04</span> Kendine ayırdığın bu mola ne kadar sürsün?</legend><div class="answer-grid"><label class="answer-card"><input type="radio" name="time" value="kisa"><span>İki lokmalık, hızlı bir mutluluk</span><b>●</b></label><label class="answer-card"><input type="radio" name="time" value="uzun"><span>Uzun uzun keyfini çıkaracağım</span><b>●</b></label><label class="answer-card"><input type="radio" name="time" value="paylas"><span>Belki biriyle paylaşırım</span><b>●</b></label><label class="answer-card"><input type="radio" name="time" value="kendime"><span>Bugün tamamen kendime</span><b>●</b></label></div></fieldset>
+        <p class="form-message" data-quiz-message aria-live="polite"></p>
+        <div class="quiz-actions"><button class="button button-dark" type="button" data-quiz-next>Sonraki soru <span>→</span></button><button class="button button-dark" type="submit" data-quiz-submit hidden>Eşleşmemi bul <span>✳</span></button><button class="quiz-back" type="button" data-quiz-back hidden>← Geri</button></div>
+      </form>
+      <div class="quiz-result" data-quiz-result hidden aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark footer-mark" href="index.html">zeda<span>.</span></a><p>Kendine ayırdığın güzel bir ara.</p><div class="footer-links"><a href="menu.html">Menü</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></div><small>© <span data-year></span> ZEDA Kahve. Bir fincan daha?</small></footer>
+</body>
+</html>
